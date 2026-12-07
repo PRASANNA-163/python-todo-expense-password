@@ -78,31 +78,31 @@ Generates secure random passwords based on the user-specified length.
 Clone the repository
 
 ```bash
-git clone https://github.com/PRASANNA-163/DecodeLabs_Internship.git
+git clone https://github.com/PRASANNA-163/python-todo-expense-password.git
 ```
 
 Navigate to the project folder
 
 ```bash
-cd Task_1
+cd 01_todo_list
 ```
 
 Run any project
 
 ```bash
-python Task_1.py
+python todo_list.py
 ```
 
 or
-
+cd 02_expense_tracker
 ```bash
-python Task_2.py
+python expense_tracker.py
 ```
 
 or
-
+cd 03_password_generator
 ```bash
-python Task_3.py
+python password_generator.py
 ```
 
 ---
@@ -159,11 +159,5 @@ A#9kL2@xPm7$
 
 **Prasanna Patthi**
 
-
----
-
-## ⭐ Acknowledgement
-
-These projects were completed as part of the **DecodeLabs Industrial Training Kit (Batch 2026)** to strengthen Python programming skills through practical implementation.
 
 ---
