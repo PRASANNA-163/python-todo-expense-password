@@ -1,4 +1,4 @@
-# Python Programming Projects - DecodeLabs Industrial Training Kit
+# Python Programming Projects
 
 This repository contains my solutions for the **DecodeLabs Industrial Training Kit (Batch 2026)**. These projects helped me strengthen my understanding of Python programming fundamentals through practical, hands-on exercises.
 
